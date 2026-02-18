@@ -1,0 +1,34 @@
+:root {
+    --bg-black: #000;
+    --bg-dark-gray: #121212;
+    --bg-medium-gray: #232323;
+
+    --text-primary: #fff;
+    --text-secondary: #b3b3b3;
+    --brand-green: #1DB954;
+
+    --font-family: 'Montserrat', sans-serif;
+    --radius-main: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--bg-black);
+    color: var(--text-primary);
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-primary);
+}
+
+h2 {
+    margin-top: 2rem;
+}

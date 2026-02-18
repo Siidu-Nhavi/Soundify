@@ -1,0 +1,72 @@
+.main {
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 340px;
+    background: var(--bg-black);
+    border-radius: var(--radius-main);
+    margin-right: 0.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    background: var(--bg-dark-gray);
+    border-radius: var(--radius-main);
+    overflow: auto;
+    padding: 0 1.5rem;
+}
+
+/* NAV */
+.nav {
+    background: var(--bg-dark-gray);
+    border-radius: var(--radius-main);
+    padding: 0.5rem;
+}
+
+.nav-option {
+    display: flex;
+    align-items: center;
+    padding: 0.6rem;
+    opacity: 0.7;
+    transition: 0.2s;
+}
+
+.nav-option:hover {
+    opacity: 1;
+}
+
+.nav-option i {
+    font-size: 1.2rem;
+}
+
+.nav-option a {
+    margin-left: 1rem;
+}
+
+/* LIBRARY */
+.library {
+    background: var(--bg-dark-gray);
+    flex: 1;
+    margin-top: 0.5rem;
+    border-radius: var(--radius-main);
+    padding: 0.5rem;
+    overflow: auto;
+}
+
+/* STICKY NAV */
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background: var(--bg-dark-gray);
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+    z-index: 10;
+}
